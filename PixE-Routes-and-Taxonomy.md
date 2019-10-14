@@ -57,3 +57,15 @@ front end sends eventId, back end looks up eventId, grabs all pictures from S3 a
 
 ### Elements
 * Drawer
+
+
+### Some Front End Naming Convention Examples
+
+components:
+camera-screen.component.js
+toolbar.component.js
+
+pages or views:
+camera.page.js or camera.view.js
+
+
