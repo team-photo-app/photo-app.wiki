@@ -10,7 +10,7 @@ React Native Libs and installs:
 These are all base expo components --> should check npm for other packages that might be better:
 
 * = already used
-# = looked up/not fully researched
+n/a = looked up/not fully researched
 
 
 Current Dependencies
@@ -48,11 +48,11 @@ Current Dependencies
 	Docs: https://nativebase.io/
 
 
-# expo-image-picker -- provides access to the systems UI for selecting images and videos from the phones library or taking a photo with the camera
+n/a expo-image-picker -- provides access to the systems UI for selecting images and videos from the phones library or taking a photo with the camera
 	Docs: https://docs.expo.io/versions/latest/sdk/imagepicker/
 
 
-# expo-image-manipulator -- An API to modify images stored on the local file system.
+n/a expo-image-manipulator -- An API to modify images stored on the local file system.
 	Docs: https://docs.expo.io/versions/latest/sdk/imagemanipulator/
 
 
