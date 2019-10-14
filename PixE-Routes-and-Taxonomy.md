@@ -1,3 +1,4 @@
+# Back End
 ## Routes
 ### /sign-in
 front ends sends user info, user authenticated and backend returns list of events (/get-events)
@@ -26,20 +27,21 @@ front end sends eventId, back end looks up eventId, grabs all pictures from S3 a
 * eventTitle
 * eventDesc
 * eventSplashImg (optional)
-* eventOwnerId
-* eventGuestIds - array of 
+* eventOwnerId - only one user is owner
+* eventGuestIds - array of userIds of guests, not owner
 * pictureIds - array of eventPictureIds (from picture schema below - associated with event)
 * qrCode (optional) 
 
 ### picture
 * userId - associated with user that saves the picture to mongo
 * eventId - associated with the event the user saves the picture to in mongo
-* pictureId - created on front end with UUID
+* pictureId - created on **front end** with UUID
 * eventPictureId - eventId+pictureId - saved in mongo, also saved with picture to s3 (as file name)
 * pictureData - gets saved to s3 with eventPictureId
 * description
 * tags - array of tags
 
+# Front End
 ## Components
 ### Landing Page
 * SignIn
