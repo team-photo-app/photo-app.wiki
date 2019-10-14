@@ -11,7 +11,7 @@ front end sends userId, events, and myEvents, backend sends back a list of all e
 ### /post-pictures
 front end sends picture data, back end saves image to S3; and saves pictureId to eventID to update event data with new pictureId 
 ### /get-pictures
-front end sends eventId, back end looks up eventId, grabs all pictures from S3 and returns all of them to front end (or front end grabs all the pics from s3 associated wtih the eventId
+front end sends eventId, back end looks up eventId, grabs all pictures from S3 and returns all of them to front end (or front end grabs all the pics from s3 associated with the eventId
 
 ## Schemas
 ### User
