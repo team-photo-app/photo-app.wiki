@@ -55,7 +55,8 @@ n/a expo-image-picker -- provides access to the systems UI for selecting images 
 n/a expo-image-manipulator -- An API to modify images stored on the local file system.
 	Docs: https://docs.expo.io/versions/latest/sdk/imagemanipulator/
 
-
+n/a expo-barcode-scanner -- duh.
+        Docs: https://docs.expo.io/versions/latest/sdk/bar-code-scanner/
 
 
 
