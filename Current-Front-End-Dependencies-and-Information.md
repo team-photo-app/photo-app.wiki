@@ -4,6 +4,9 @@
 React Native Libs and installs:
 
 
+# https://github.com/expo/awesome-expo
+
+
 These are all base expo components --> should check npm for other packages that might be better:
 
 * = already used
