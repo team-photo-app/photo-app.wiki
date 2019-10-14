@@ -11,7 +11,8 @@ These are all base expo components --> should check npm for other packages that 
 
 
 Current Dependencies
-	"@expo/vector-icons": "^10.0.0",
+```
+    "@expo/vector-icons": "^10.0.0",
     "expo": "^35.0.0",
     "expo-camera": "~7.0.0",
     "expo-media-library": "~7.0.0",
@@ -24,6 +25,7 @@ Current Dependencies
     "react-native-web": "^0.11.7",
     "react-navigation": "^3.13.0",
     "react-native-gesture-handler": "~1.3.0"
+```
 
 * expo-permissions -- asks/gives permissions.
 
