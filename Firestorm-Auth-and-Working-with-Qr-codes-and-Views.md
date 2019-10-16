@@ -25,7 +25,7 @@ allow write: if eventUUID in "auth props or something"
 
 
 * View Security Filter
- * "Event Data UUID in Auth Props"
+  * "Event Data UUID in Auth Props"
 
 
 # Firestore Security Filter
@@ -34,12 +34,12 @@ This is Written in the database rules tab
 
 
 * Create Security Filter
- * https://firebase.google.com/docs/auth/admin/custom-claims
-** Must be back end privledged
+  * https://firebase.google.com/docs/auth/admin/custom-claims
+  * Must be back end privledged
 
 * Query Security Filter
- * Event UUID "in" (thats a keyword. in.) auth props
- * https://firebase.google.com/docs/rules/rules-language
+  * Event UUID "in" (thats a keyword. in.) auth props
+  * https://firebase.google.com/docs/rules/rules-language
 
 
 # Auth Admin Props
