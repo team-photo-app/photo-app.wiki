@@ -1,10 +1,11 @@
 
 
 
-#Data Store Security Filter
+# Data Store Security Filter
+
 this is written in the storage rules tab
 
-** https://firebase.google.com/docs/storage/security/user-security
+ * https://firebase.google.com/docs/storage/security/user-security
 
 ```
 // Anyone to read a public image if the file is less than 100kB
@@ -23,24 +24,25 @@ allow write: if eventUUID in "auth props or something"
 
 
 
-*View Security Filter
-** "Event Data UUID in Auth Props"
+* View Security Filter
+ * "Event Data UUID in Auth Props"
 
 
-#Firestore Security Filter
+# Firestore Security Filter
+
 This is Written in the database rules tab
 
 
 * Create Security Filter
-** https://firebase.google.com/docs/auth/admin/custom-claims
+ * https://firebase.google.com/docs/auth/admin/custom-claims
 ** Must be back end privledged
 
 * Query Security Filter
-** Event UUID "in" (thats a keyword. in.) auth props
-** https://firebase.google.com/docs/rules/rules-language
+ * Event UUID "in" (thats a keyword. in.) auth props
+ * https://firebase.google.com/docs/rules/rules-language
 
 
-#Auth Admin Props
+# Auth Admin Props
 * Need events to be stored in a list.
 ```
 admin.auth().setCustomUserClaims(uid, {admin: true}).then(() => {
@@ -57,12 +59,12 @@ events: lists,
 
 
 
-#Firebase Functions
+# Firebase Functions
 * Need a seperate role privledge for backend user.
 
 
 
-#Usefull Mother Fucking Links -- Samuel L. Jackson
+# Usefull Mother Fucking Links -- Samuel L. Jackson
 
 
 * Controlling Data Access Using Firebase Auth Custom Claims
