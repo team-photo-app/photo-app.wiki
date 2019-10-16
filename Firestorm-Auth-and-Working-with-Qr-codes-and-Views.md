@@ -2,6 +2,7 @@
 
 
 #Data Store Security Filter
+this is written in the storage rules tab
 
 ** https://firebase.google.com/docs/storage/security/user-security
 
@@ -21,15 +22,18 @@ allow write: if eventUUID in "auth props or something"
 
 
 
+
 *View Security Filter
 ** "Event Data UUID in Auth Props"
 
 
 #Firestore Security Filter
+This is Written in the database rules tab
+
 
 * Create Security Filter
 ** https://firebase.google.com/docs/auth/admin/custom-claims
-** Must be back end privileged
+** Must be back end privledged
 
 * Query Security Filter
 ** Event UUID "in" (thats a keyword. in.) auth props
@@ -54,11 +58,11 @@ events: lists,
 
 
 #Firebase Functions
-* Need a separate role privilege for backend user.
+* Need a seperate role privledge for backend user.
 
 
 
-#Useful Mother Fucking Links -- Samuel L. Jackson
+#Usefull Mother Fucking Links -- Samuel L. Jackson
 
 
 * Controlling Data Access Using Firebase Auth Custom Claims
