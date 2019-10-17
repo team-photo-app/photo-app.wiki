@@ -1,5 +1,5 @@
 ## MVP - Goals
-* Slackbot
+*
   * Functional 
   * @8:00am every day- it generates a random inspirational quote 
   * Can also generate a random quote on demand 
@@ -7,8 +7,8 @@
   * Ability to ‘delete’ quotes they don’t like (ability for USERS to update/create/read/delete)
  
 ## Stretch
-* Alexa with similar/same functionality 
-* Maybe text messaging? 
+* with similar/same functionality 
+* Maybe ? 
 * Let users set reminder time themselves 
 * Things other than quotes (music, gifs, videos, pictures)
 	
