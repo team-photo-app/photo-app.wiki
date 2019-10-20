@@ -1,10 +1,7 @@
-
-
-
 React Native Libs and installs:
 
 
-# https://github.com/expo/awesome-expo
+## https://github.com/expo/awesome-expo
 
 
 These are all base expo components --> should check npm for other packages that might be better:
@@ -59,11 +56,9 @@ n/a expo-barcode-scanner -- duh.
         Docs: https://docs.expo.io/versions/latest/sdk/bar-code-scanner/
 
 
-
 HELPFUL EXAMPLES:
 https://github.com/expo/examples/tree/master/with-formdata-image-upload --
-	A common requirement for apps is to be able to upload an image to a server. This example shows how you can use ImagePicker to snap a photo or grab it from your camera roll, then use FormData with fetch to upload it to a server. The /backend demsontrates a simple Node app that uploads an image to S3. The /app directory contains the Expo app that sends the image to that backend
-
+A common requirement for apps is to be able to upload an image to a server. This example shows how you can use ImagePicker to snap a photo or grab it from your camera roll, then use FormData with fetch to upload it to a server. The /backend demsontrates a simple Node app that uploads an image to S3. The /app directory contains the Expo app that sends the image to that backend
 
 
 https://bestofjs.org -- Over all good site for JavaScript Links
