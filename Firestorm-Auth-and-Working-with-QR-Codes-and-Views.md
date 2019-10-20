@@ -1,7 +1,5 @@
 # Data Store Security Filter
 
-this is written in the storage rules tab
-
  * https://firebase.google.com/docs/storage/security/user-security
 
 ```
