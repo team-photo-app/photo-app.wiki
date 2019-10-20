@@ -1,10 +1,9 @@
 ## MVP - Goals
-*
-  * Functional 
-  * @8:00am every day- it generates a random inspirational quote 
-  * Can also generate a random quote on demand 
-  * Sign in/Sign out - each individual user can pick their theme or pick their own quotes
-  * Ability to ‘delete’ quotes they don’t like (ability for USERS to update/create/read/delete)
+* Functional 
+* @8:00am every day- it generates a random inspirational quote 
+* Can also generate a random quote on demand 
+* Sign in/Sign out - each individual user can pick their theme or pick their own quotes
+* Ability to ‘delete’ quotes they don’t like (ability for USERS to update/create/read/delete)
  
 ## Stretch
 * with similar/same functionality 
