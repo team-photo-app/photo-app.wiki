@@ -1,4 +1,4 @@
-* # Development Schedule
+# Development Schedule
 ## Class 45 (Project Planning)
 * Create your github organization
 * Back-End Repo
