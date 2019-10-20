@@ -6,9 +6,9 @@ Platform agnostic
 	<TextInput> ==> ""
 Still use Javascript, just uses React Native's components
 
-Expo CLI v React Native CLI
+## Expo CLI v React Native CLI
 
-Expo:
+### Expo:
 + managed app development
 	ex access to camera, etc
 + abstracts some complexity away
@@ -16,14 +16,14 @@ Expo:
 	limited to expo ecosystem
 - abstracts some complexity away
 
-React Native CLI:
+### React Native CLI:
 
 + Full control
 - Bare Bones, no convenience or utility features
 
 (Just use Expo)
 
-Simulators:
+## Simulators:
 
 Expo: in browser simulator for both?
 
@@ -41,14 +41,12 @@ Basics 1h18
 Debugging 3h10
 Bread & Butter 3h41
 
-======================================
-  Styling
-======================================
+
+## Styling
 Inline styles vs Stylesheet Objects
 (Use Stylesheet object)
 
-//////////////
-Inline style:
+### Inline style
 	<TextInput style={ {borderColor: black, key: value, key, value, ...} }/>
 	- don't use quotations around keys ie 'border-color': 'black' is wrong
 	- style properties are heavily influenced by CSS but are specific to react-native ( border-color is borderColor )
@@ -62,8 +60,7 @@ Inline style:
 		padding: 10
 	}}
 
-//////////////
-StyleSheet:
+### StyleSheet:
 
 automatically adds validation for incorrect styles.
 
@@ -86,8 +83,7 @@ Now, import into whichever component and style={styles.arbitaryName}
 
 Now it's -=Modular=-
 
-///////////////
-Layout
+## Layout
 
 	React-native makes use of flexbox
 	Every <View> uses flexbox by default
@@ -131,8 +127,7 @@ Layout
 
 	In react native's flexbox, if children dont have a flex: number property, then the parent container will only be as high and wide as its tallest and widest children. Adding a flex: number to children will add context to the parent container and allocate space depending on the flex properties of its children.
 
-///////////////
-ScrollView
+## ScrollView
 
 Scrolling is not default in react native.
 
@@ -146,8 +141,7 @@ HOWEVER
 	If contents are variable, consider using <FlatList>
 	In other words - use ScrollView for fixed lists (menu)
 
-//////////////
-FlatList
+## FlatList
 
 Flatlist replaces mapping over a list of things. To do this is needs a 'data' and a 'renderItem' attribute.
 data = a data source (ie array of stuff)
@@ -200,8 +194,7 @@ import { FlatList } from 'react-native'
 	</View>
 )}
 
-///////////////////////
-Pressables
+## Pressables
 
 Touchable / TouchableOpacity / TouchableHighlight
 
@@ -212,9 +205,7 @@ Wrap elements with a <Touchable></Touchable>
 	... element to be pressable ...
 <TouchableOpacity/>
 
-======================================
-  Modal Components
-======================================
+## Modal Components
 
 import { Modal } from 'react-native';
 
@@ -224,9 +215,7 @@ import { Modal } from 'react-native';
 </Modal>
 
 
-======================================
-  State (functional) review
-======================================
+## State (functional) review
 
 import { useState } from 'react';
 
