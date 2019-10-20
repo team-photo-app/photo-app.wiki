@@ -1,4 +1,4 @@
-React Native
+# React Native
 
 Has its own components v HTML tags
 Platform agnostic
