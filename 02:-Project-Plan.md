@@ -1,14 +1,27 @@
-## MVP - Goals
+## Initial Planning
 ![initial whiteboard](https://github.com/team-photo-app/photo-app/blob/master/pixe.png)
-* 
- 
-## Stretch
-* 
+
+## Prototype
+![map and stretch](https://github.com/team-photo-app/photo-app/blob/master/pixe-2.png)
+
+## MVP Goals
+* Native app using React and Google Firebase
+* Oauth signup and login using Google
+* Users create events
+* Users take pictures that store to and are viewable from Google Firebase
+
+## Stretch Goals
+* User creates event, app generates QR code
+* Users create multiple events
+* QR code usable by users to sign up for event
 
 ## Technical Tasks/Estimates (User Stories):
-* As a developer I want to import an API off of a quotes generator  (est. 3 hours)
-* As a developer, I want to generate a quote randomly and send it to user (est. 2 hours)
-* As a developer I want the users to be able to signup(post), signin (post), signout (est. 4 hours)
-* As a user I want the ability to create, edit, and delete quotes in my category/database (est. 2 hours) 
-* As a developer, I want to authorize the different routes (est. 2 hours)
-* As a developer, I want to be able to send the quote at the default time by implementing a scheduler 
+* As a developer, I want users to be able to sign up and sign in using Google Oauth  (est. 5 hours)
+* As a developer, I want users to be able to use their camera to take pictures (est. 4 hours)
+* As a developer, I want users to be able to save photos they took to a cloud database (est. 4 hours)
+* As a developer, I want users to be able to view the photos of all guests of the event (best. 4 hours)
+* As a developer, I want users to create events and view their events (est. 5 hours)
+* As a developer, 
+* As a developer, I want user information to be stored on picture data when saved (est. 3 hours)
+* As a user, I want the UI to be beautiful, easy and intuitive to use
+* As a user, I want to be able to share the QR code with my guests easily 
